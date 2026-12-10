@@ -1,0 +1,40 @@
+public class Rectangle extends Shape{
+    public double height; //Instant Variable
+    public double width; //Instant Variable
+
+    public Rectangle(){
+
+    }
+
+    public Rectangle(double height, double width){
+        this.height=height;
+        this.width=width;
+    }
+
+    public void setHeight(double height) {
+        this.height = height;
+    }
+
+    public double getHeight() {
+        return height;
+    }
+
+    public void setWidth(double width) {
+        this.width = width;
+    }
+
+    public double getWidth() {
+        return width;
+    }
+    public double calculateArea() {
+        double rectangleArea;
+        rectangleArea = height * width;
+        return rectangleArea;
+    }
+
+    public double calculateCircumference() {
+        double perimeter;
+        perimeter = 2 * (height + width);
+        return perimeter;
+    }
+}
