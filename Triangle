@@ -1,0 +1,41 @@
+public class Triangle extends Shape {
+    public double height;//Instant Variable
+    public double base; //Instant Variable
+
+    public Triangle() {
+
+    }
+
+    public Triangle(double height, double base) {
+        this.height = height;
+        this.base = base;
+    }
+
+    public void setHeight(double height) {
+        this.height = height;
+    }
+
+    public double getHeight() {
+        return height;
+    }
+
+    public void setBase(double base) {
+        this.base = base;
+    }
+
+    public double getBase() {
+        return base;
+    }
+
+    public double calculateArea() {
+        double triangleArea;
+        triangleArea = (height * base) / 2;
+        return triangleArea;
+    }
+
+    public double calculateCircumference() {
+        double perimeter;
+        perimeter = 3 * base;
+        return perimeter;
+    }
+}
